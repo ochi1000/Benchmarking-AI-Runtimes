@@ -1,0 +1,14 @@
+# Raspberry Pi runtime targets:
+# - ONNX Runtime CPU
+# - LiteRT (TFLite)
+# Keep this lightweight for deployment; model export is done on a separate host.
+numpy>=1.24.0
+opencv-python-headless>=4.8.0
+psutil>=5.9.0
+onnxruntime>=1.17.0
+
+# LiteRT package selection by Python version:
+# - Python <3.13: prefer tflite-runtime
+# - Python >=3.13: use ai-edge-litert (tflite-runtime wheels are often unavailable)
+tflite-runtime>=2.14.0; python_version < "3.13"
+ai-edge-litert>=1.2.0; python_version >= "3.13"

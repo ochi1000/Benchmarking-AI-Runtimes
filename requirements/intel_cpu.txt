@@ -1,0 +1,8 @@
+-r base.txt
+
+# Intel CPU runtime targets:
+# - ONNX Runtime CPU
+# - OpenVINO
+onnxruntime>=1.17.0
+openvino>=2024.0.0
+

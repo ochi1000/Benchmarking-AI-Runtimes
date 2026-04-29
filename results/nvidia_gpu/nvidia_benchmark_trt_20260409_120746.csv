@@ -1,0 +1,2 @@
+device_label,latency_mean_ms,latency_p50_ms,latency_p90_ms,latency_p99_ms,latency_std_ms,load_time_ms,model_path,rss_after_load_mb,rss_before_load_mb,rss_peak_during_benchmark_mb,runtime_key,runtime_name,runtime_provider,throughput_fps,timestamp_utc
+nvidia_gpu,38.15573766594753,37.667700002202764,43.68489000189584,56.65189798193751,5.223581093208191,298.87160001089796,C:\Users\LSUSStudent\Documents\ochis projects\AI Runtimes\runtime_benchmark\models\tensorrt\yolo11n.engine,238.961,83.066,325.621,trt,TensorRT,CUDA,26.208378114845363,2026-04-09T17:07:46.076697+00:00

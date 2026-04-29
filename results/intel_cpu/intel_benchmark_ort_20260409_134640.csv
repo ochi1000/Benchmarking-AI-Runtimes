@@ -1,0 +1,2 @@
+device_label,latency_mean_ms,latency_p50_ms,latency_p90_ms,latency_p99_ms,latency_std_ms,load_time_ms,model_path,rss_after_load_mb,rss_before_load_mb,rss_peak_during_benchmark_mb,runtime_key,runtime_name,runtime_provider,throughput_fps,timestamp_utc
+intel_cpu,40.31315199953193,39.66204999596812,43.38564001955092,71.8179020116804,5.486165075310694,102.20299998763949,C:\Users\LSUSStudent\Documents\ochis projects\AI Runtimes\runtime_benchmark\models\onnx\yolo11n.onnx,80.328,60.223,162.25,ort,ONNX Runtime,CPUExecutionProvider,24.805800350506225,2026-04-09T18:46:40.167690+00:00

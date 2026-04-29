@@ -1,0 +1,2 @@
+device_label,latency_mean_ms,latency_p50_ms,latency_p90_ms,latency_p99_ms,latency_std_ms,load_time_ms,model_path,rss_after_load_mb,rss_before_load_mb,rss_peak_during_benchmark_mb,runtime_key,runtime_name,runtime_provider,throughput_fps,timestamp_utc
+raspberry_pi,273.33704230666245,273.3237325001028,273.7073402998931,274.0826259099663,0.26854249446767275,34.51978600014627,/home/pi/runtime_benchmark/models/tflite/yolo11n_float32.tflite,129.875,54.219,156.5,litert,LiteRT (TFLite),CPU,3.658486941839662,2026-04-11T00:45:57.192019+00:00

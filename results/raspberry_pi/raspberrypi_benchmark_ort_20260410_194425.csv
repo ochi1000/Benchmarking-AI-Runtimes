@@ -1,0 +1,2 @@
+device_label,latency_mean_ms,latency_p50_ms,latency_p90_ms,latency_p99_ms,latency_std_ms,load_time_ms,model_path,rss_after_load_mb,rss_before_load_mb,rss_peak_during_benchmark_mb,runtime_key,runtime_name,runtime_provider,throughput_fps,timestamp_utc
+raspberry_pi,149.38804823999212,145.3699040000629,166.28297180009213,177.74365651005837,10.666797507918199,51.01492199992208,/home/pi/runtime_benchmark/models/onnx/yolo11n.onnx,91.984,67.812,153.891,ort,ONNX Runtime,CPUExecutionProvider,6.6939759357020225,2026-04-11T00:44:25.482764+00:00

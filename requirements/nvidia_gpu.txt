@@ -1,0 +1,10 @@
+-r base.txt
+
+# NVIDIA GPU runtime targets:
+# - ONNX Runtime CUDA provider
+# - TensorRT
+onnxruntime-gpu>=1.17.0
+
+# Use CUDA-12 TensorRT wheel to match CUDA 12.x stacks.
+tensorrt-cu12>=10.16.0
+pycuda

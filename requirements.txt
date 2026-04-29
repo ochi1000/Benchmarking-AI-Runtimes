@@ -1,0 +1,7 @@
+-r requirements/base.txt
+
+# Optional runtime backends (install per machine target):
+# - requirements/raspberry_pi.txt
+# - requirements/intel_cpu.txt
+# - requirements/nvidia_gpu.txt
+

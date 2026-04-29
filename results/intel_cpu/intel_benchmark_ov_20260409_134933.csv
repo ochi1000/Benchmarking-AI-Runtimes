@@ -1,0 +1,2 @@
+device_label,latency_mean_ms,latency_p50_ms,latency_p90_ms,latency_p99_ms,latency_std_ms,load_time_ms,model_path,rss_after_load_mb,rss_before_load_mb,rss_peak_during_benchmark_mb,runtime_key,runtime_name,runtime_provider,throughput_fps,timestamp_utc
+intel_cpu,28.309453667219106,27.39020000444725,31.117420000373386,37.83879899361636,3.4424316986924266,779.9436000059359,C:\Users\LSUSStudent\Documents\ochis projects\AI Runtimes\runtime_benchmark\models\openvino\yolo11n_openvino_model,132.773,65.277,153.199,ov,OpenVINO,CPU,35.32388903562447,2026-04-09T18:49:33.333750+00:00
